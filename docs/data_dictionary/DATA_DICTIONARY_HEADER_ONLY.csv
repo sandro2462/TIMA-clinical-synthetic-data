@@ -1,0 +1,160 @@
+dataset,source_file,variable,type,missing_any
+COVID-19 (Brussels),covid_TIMA_clean.csv,PAZ_ID,identifier,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Age,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Sex,categorical (text),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,BMI,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Ethnicity,categorical (text),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Hypertension,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Hypercholesterolemia,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Diabetes,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,COPD,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Asthma,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,StatinsPreH,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Anticoagulants,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,ACE.i,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,ARB.s,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Affected.lung.lobes.CT,categorical/ordinal (numeric codes),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,CTScore,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Cough,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Dyspnea,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,ThoracicPain,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Anosmia,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,TempGT37.3,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Myalgia,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Fatigue,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Rhinitis,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,ThroatPain,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Headache,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Anorexia,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Diarrhea,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Confusion,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Vertigo,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Vomiting,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,StatinsDuringH,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Hydroxychloroquine,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Leukocytes,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Neutrophil,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Lymphocyt,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,eGFRlt60,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,CRP,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,CK,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,AST,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,ALT,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Death,binary (0/1),no
+COVID-19 (Brussels),covid_TIMA_clean.csv,HospitalDays,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,ICUlength,numeric,no
+COVID-19 (Brussels),covid_TIMA_clean.csv,Intubation,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PAZ_ID,identifier,no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,ETA_FASCIA,categorical (text),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,female,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,Emocoltura_Specimen,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,Emocoltura_negativa,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,ND,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,S.aureus,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,Coagulasi-negative staphylococci,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,streptococci,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,streptococci viridanti,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,nutritional variant streptococci,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,gram-negative bacteria (NON-HACEK),binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,Candida spp,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,other organism,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IPERTENSIONE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,DIABETE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,OBESITA,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,BPCO,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,FE,numeric,no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,TOSSICODIPENDENTE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,REDOSI_NO,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PREGRESSAPROTESI_DER,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,TIPO_PREGRESSAPROTESI_DER,categorical (text),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,NUMERODIREDO,categorical/ordinal (numeric codes),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IABP_PRE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,ARTERIOPATIAPERIFERICA,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,NEOPLASIA_DER,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PATNEUROLOGICAPRECEDENTE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,ANGINAINST,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,SHOCK,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,SCOMPENSO,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IMAlt48H,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IMAlt90GG,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,ENDOATTIVA,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,INTUBPRE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PAPSgt50,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,LOGISTIC_EUROSCORE,numeric,no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,EUROSCORE_IMPUTATO,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,CIRROSI,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,irc,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,DIALISI,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PMK,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,ASCESSO,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,VEGETAZIONI,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PERFORAZIONELEMBO,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,DISTACCO,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,ACCESSO,categorical/ordinal (numeric codes),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,DECESSO_EARLY,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,VALVOLE_IMPUTATE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,SEDE_IE,categorical (text),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IE_AORTICA,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IE_MITRALICA,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IE_TRICUSPIDALE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IE_POLMONARE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,IE_MULTIVALVOLARE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,N_VALVOLE_COINVOLTE,categorical/ordinal (numeric codes),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,LESIONE_AORTICA,categorical (text),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,LESIONE_MITRALICA,categorical (text),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,LESIONE_TRICUSPIDALE,categorical (text),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,LESIONE_POLMONARE,categorical (text),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PROTESI_AORTICA_TESTUALE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PROTESI_MITRALICA_TESTUALE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PROTESI_TRICUSPIDALE_TESTUALE,binary (0/1),no
+"GIROC single centre, curated",GIROC_SANDON_FINALE.csv,PROTESI_POLMONARE_TESTUALE,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,PAZ_ID,identifier,no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,ETA_FASCIA,categorical (text),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,female,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,SEDE_ENDOCARDITE,categorical/ordinal (numeric codes),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,PATOLOGIADERIVATADALLENDOCARDITE,categorical (text),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,Emocoltura_Specimen,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,Emocoltura_negativa,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,ND,binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,S.aureus,binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,Coagulasi-negative staphylococci,binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,streptococci,binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,streptococci viridanti,binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,nutritional variant streptococci,binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,gram-negative bacteria (NON-HACEK),binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,Candida spp,binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,other organism,binary (0/1),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,IPERTENSIONE,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,DIABETE,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,OBESITA,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,BPCO,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,FE,numeric,no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,TOSSICODIPENDENTE,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,REDOSI_NO,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,PREGRESSAPROTESI,categorical (text),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,NUMERODIREDO,categorical/ordinal (numeric codes),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,IABP_PRE,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,ARTERIOPATIAPERIFERICA,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,NEOPLASIA,categorical (text),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,PATNEUROLOGICAPRECEDENTE,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,ANGINAINST,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,SHOCK,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,SCOMPENSO,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,IMAlt48H,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,IMAlt90GG,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,ENDOATTIVA,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,INTUBPRE,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,PAPSgt50,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,ADD_EUROSCORE,categorical (text),yes
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,LOGISTIC_EUROSCORE,free text / high-cardinality text,no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,CIRROSI,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,irc,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,DIALISI,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,PMK,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,ASCESSO,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,VEGETAZIONI,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,PERFORAZIONELEMBO,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,DISTACCO,binary (0/1),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,distanza_in_gg,categorical (text),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,ACCESSO,categorical/ordinal (numeric codes),no
+"GIROC single centre, raw",GIROC_CENTRO_ANONIMIZZATO.csv,DECESSO_EARLY,binary (0/1),no

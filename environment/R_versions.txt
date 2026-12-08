@@ -1,0 +1,5 @@
+R version 4.5.2 (2025-10-31), system installation (/usr/bin/Rscript), recorded 2026-12-07
+Packages loaded by the deposited R scripts: lme4 1.1.38 (with Matrix 1.7.4), parallel (base R)
+Platform: Linux 6.6.87.2-microsoft-standard-WSL2 x86_64 (Windows Subsystem for Linux 2)
+GPU used for CTGAN/TVAE and XGBoost: NVIDIA GeForce RTX 5070 (driver 591.74), torch 2.11.0+cu128
+Note: versions recorded at packaging time; the documented environment at analysis time is in AMBIENTE_E_IMPLEMENTAZIONI.md.
